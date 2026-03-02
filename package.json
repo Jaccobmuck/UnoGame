@@ -1,0 +1,8 @@
+{
+  "name": "uno-game-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "echo Run dev in two terminals: (1) npm run dev --prefix server  (2) npm run dev --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client"
+  }
+}
